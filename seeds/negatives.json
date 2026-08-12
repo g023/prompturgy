@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "sd-universal-light",
+    "name": "Universal — light touch",
+    "target": "sdxl",
+    "strength": "light",
+    "description": "The short list. Long negatives eat conditioning budget for very little return; start here.",
+    "body": "lowres, jpeg artifacts, watermark, signature, text, blurry, out of focus"
+  },
+  {
+    "slug": "sd-universal-balanced",
+    "name": "Universal — balanced",
+    "target": "sdxl",
+    "strength": "balanced",
+    "description": "The everyday default for SDXL-family models. Covers quality, artefacts and the most common anatomy failures.",
+    "body": "lowres, worst quality, low quality, jpeg artifacts, watermark, signature, username, text, logo, blurry, out of focus, bad anatomy, extra fingers, fused fingers, missing fingers, malformed hands, extra limbs, disfigured, mutated, cropped, frame, border"
+  },
+  {
+    "slug": "portrait-skin",
+    "name": "Portrait — real skin",
+    "target": "sdxl",
+    "strength": "balanced",
+    "description": "Fights the plastic-doll look. Pair it with a positive that actually describes skin texture — negatives alone will not get you there.",
+    "body": "plastic skin, waxy skin, airbrushed, over-smoothed, beauty filter, uncanny valley, doll-like, symmetrical face, dead eyes, glassy eyes, extra teeth, crooked teeth, bad hands, deformed ears, oversaturated"
+  },
+  {
+    "slug": "product-clean",
+    "name": "Product — clean plate",
+    "target": "sdxl",
+    "strength": "aggressive",
+    "description": "For catalogue stills where a stray reflection or a cast shadow ruins the cut-out.",
+    "body": "cluttered background, props, hands, people, reflections of the photographer, dust, fingerprints, scratches, wrinkled backdrop, uneven lighting, colour cast, harsh shadow, blown highlights, text, label misspelling, watermark"
+  },
+  {
+    "slug": "architecture-clean",
+    "name": "Architecture — clean lines",
+    "target": "sdxl",
+    "strength": "balanced",
+    "description": "Keeps verticals vertical and removes the usual architectural-render tells.",
+    "body": "converging verticals, keystoning, lens distortion, tilted horizon, warped windows, impossible geometry, floating objects, cars, people, powerlines, construction debris, oversaturated sky, hdr halo, chromatic aberration"
+  },
+  {
+    "slug": "landscape-natural",
+    "name": "Landscape — natural grade",
+    "target": "sdxl",
+    "strength": "balanced",
+    "description": "Steers away from the over-cooked HDR calendar look.",
+    "body": "hdr, oversaturated, clipped highlights, crushed blacks, halo around horizon, fake sun rays, rainbow gradient sky, watermark, tourists, powerlines, motion blur"
+  },
+  {
+    "slug": "text-and-marks",
+    "name": "Text and marks only",
+    "target": "generic",
+    "strength": "light",
+    "description": "Minimal preset for models that only really need to be told to leave the frame clean.",
+    "body": "watermark, signature, text, caption, logo, frame, border, cropped"
+  },
+  {
+    "slug": "illustration-clean",
+    "name": "Illustration — clean line",
+    "target": "sdxl",
+    "strength": "balanced",
+    "description": "For drawn and painted work where photographic artefacts are the enemy.",
+    "body": "photo, photorealistic, 3d render, sketchy lines, unfinished, muddy colours, jpeg artifacts, watermark, signature, extra fingers, bad anatomy, off-model, inconsistent line weight"
+  },
+  {
+    "slug": "krea-inline-hints",
+    "name": "Krea 2 — inline exclusions",
+    "target": "krea2",
+    "strength": "light",
+    "description": "Krea 2 has no separate negative field. Prompturgy folds these into the positive as low-weight terms; keep the list very short or you will steer the whole image.",
+    "body": "watermark, text overlay, plastic skin"
+  },
+  {
+    "slug": "zimage-minimal",
+    "name": "z-image — minimal",
+    "target": "zimage",
+    "strength": "light",
+    "description": "z-image responds better to describing what you want than to long exclusion lists. Keep it to the three things it actually gets wrong.",
+    "body": "watermark, distorted hands, garbled text"
+  }
+]

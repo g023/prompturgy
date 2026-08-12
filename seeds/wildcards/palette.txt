@@ -1,0 +1,15 @@
+# Colour palettes. Used as __palette__
+teal and amber complementary grade
+desaturated earth tones with one red accent
+monochrome with a single warm highlight
+pastel mint, cream and dusty rose
+high-contrast black and white, deep blacks
+sun-bleached kodachrome reds and cyans
+cold steel blues with sodium orange
+muted olive, ochre and bone
+electric magenta against deep indigo
+sepia and oxidised copper
+arctic white, pale grey and glacier blue
+saturated tropical greens and coral
+ink black with gold leaf accents
+faded polaroid pastels, lifted blacks

@@ -1,0 +1,19 @@
+[
+  { "slug": "portrait",      "name": "Portrait",       "color": "#e4796b", "icon": "◉", "sort": 10,  "description": "People — faces, figures, character studies." },
+  { "slug": "landscape",     "name": "Landscape",      "color": "#5fb37e", "icon": "▲", "sort": 20,  "description": "Land, sea, sky and the weather over them." },
+  { "slug": "architecture",  "name": "Architecture",   "color": "#8aa0bd", "icon": "▤", "sort": 30,  "description": "Built space, interior and exterior." },
+  { "slug": "product",       "name": "Product",        "color": "#d8a44b", "icon": "◈", "sort": 40,  "description": "Commercial stills — objects on a set." },
+  { "slug": "still-life",    "name": "Still Life",     "color": "#b48ec4", "icon": "❑", "sort": 50,  "description": "Arranged objects, tabletop, food." },
+  { "slug": "concept-art",   "name": "Concept Art",    "color": "#6f9dd6", "icon": "✦", "sort": 60,  "description": "Production design, environments, key art." },
+  { "slug": "character",     "name": "Character",      "color": "#c8746f", "icon": "☗", "sort": 70,  "description": "Designed characters, costume, creature work." },
+  { "slug": "sci-fi",        "name": "Science Fiction","color": "#4fb0c4", "icon": "⬡", "sort": 80,  "description": "Speculative technology and futures." },
+  { "slug": "fantasy",       "name": "Fantasy",        "color": "#9a7bd0", "icon": "❋", "sort": 90,  "description": "Myth, magic and the pre-modern imaginary." },
+  { "slug": "abstract",      "name": "Abstract",       "color": "#7f8794", "icon": "◐", "sort": 100, "description": "Form, colour and texture without narrative." },
+  { "slug": "editorial",     "name": "Editorial",      "color": "#d4737f", "icon": "❖", "sort": 110, "description": "Magazine, fashion and reportage framing." },
+  { "slug": "macro",         "name": "Macro",          "color": "#63b19b", "icon": "◎", "sort": 120, "description": "Extreme close work — texture and scale." },
+  { "slug": "street",        "name": "Street",         "color": "#8d8577", "icon": "⌁", "sort": 130, "description": "Unposed public life." },
+  { "slug": "interior",      "name": "Interior",       "color": "#c39a72", "icon": "▣", "sort": 140, "description": "Rooms, light and the objects in them." },
+  { "slug": "wildlife",      "name": "Wildlife",       "color": "#6aa84f", "icon": "❂", "sort": 150, "description": "Animals in and out of habitat." },
+  { "slug": "typography",    "name": "Typography",     "color": "#9aa2b1", "icon": "A", "sort": 160, "description": "Lettering, signage and text-in-image." },
+  { "slug": "template",      "name": "Templates",      "color": "#7aa2f7", "icon": "⌘", "sort": 900, "description": "Reusable scaffolds with slots and wildcards." }
+]

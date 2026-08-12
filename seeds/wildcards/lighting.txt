@@ -1,0 +1,21 @@
+# Lighting conditions, one per line. Used as __lighting__
+golden hour backlight raking across the frame
+overcast north-window light, soft and directionless
+a single hard key at 45 degrees with deep falloff
+practical neon signage bleeding magenta into the shadows
+candlelight from below, warm and unstable
+blue hour ambience with a warm interior spill
+dappled sunlight filtered through leaves
+harsh midday sun with short black shadows
+bounced fill from a white card, no visible shadow edge
+volumetric shafts through dust and a high window
+rim light separating the subject from a dark ground
+firelight flicker with orange highlights and cyan shadow
+sodium streetlight through wet air
+softbox key with a subtle hair light
+moonlight, cold and low-contrast
+studio strobe with a gridded spot, dramatic falloff
+bioluminescent glow from below the surface
+screen glow lighting the face from a laptop
+sunset through a dusty windshield
+lightning flash freezing the moment

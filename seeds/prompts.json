@@ -1,0 +1,471 @@
+[
+  {
+    "title": "Lighthouse Keeper's Hands",
+    "target": "krea2",
+    "category": "portrait",
+    "tags": ["portrait", "hands", "weathered", "natural light", "documentary"],
+    "user_rating": 9,
+    "positive": "A close portrait of a lighthouse keeper in her seventies, seated at a scarred wooden table with her hands folded in front of her. Salt-cracked knuckles, a thin white scar across one thumb, wedding ring worn to a smooth band. Soft overcast light from a small window on the left falls across her face and dies into the room behind her. She is looking slightly past the lens, unhurried. Shot on 85mm at f/2, focus on the eyes, hands falling gently soft. Muted palette of wet slate, oiled wood and the faded blue of her jumper. Quiet, unsentimental, documentary.",
+    "negative": "plastic skin, beauty retouching, watermark",
+    "notes": "Krea 2 rewards a single clear subject with one specific physical detail — the scar does more work than three adjectives. The 'looking slightly past the lens' line reliably breaks the dead-centre staring-doll composition."
+  },
+  {
+    "title": "Night Shift, Fourth Floor",
+    "target": "krea2",
+    "category": "portrait",
+    "tags": ["portrait", "night", "interior", "cinematic", "available light"],
+    "user_rating": 8.5,
+    "positive": "A nurse at the end of a fourteen-hour shift, standing in a hospital corridor at four in the morning, one shoulder against the wall, coffee cup held at chest height. Fluorescent tubes overhead render her skin faintly green; a warmer light spills from an open doorway behind her and edges her hair. Scrubs creased, badge turned backwards, expression neither sad nor happy — simply emptied out. 35mm, waist up, shallow depth so the corridor recedes into soft green-grey. Palette of institutional mint, sodium orange and pale skin.",
+    "negative": "glamour lighting, smiling, watermark, text",
+    "notes": "The two-source lighting description (cold overhead, warm doorway) is what makes this read as a photograph rather than a render."
+  },
+  {
+    "title": "Beekeeper at the Hive",
+    "target": "krea2",
+    "category": "portrait",
+    "tags": ["portrait", "outdoor", "golden hour", "occupation"],
+    "user_rating": 8,
+    "positive": "A beekeeper lifting a frame from an open hive, veil pushed back off the face, bees loose in the air around him and one crawling on his forearm. Late afternoon sun comes from behind and low, lighting the bees into small bright points and rimming the edge of the veil. Sweat on the temple, propolis staining the fingertips. Waist-up, 50mm, everything beyond the frame he is holding falls into warm bokeh. Palette of honey amber, faded canvas white and dry grass.",
+    "negative": "watermark, text overlay",
+    "notes": "Backlit small particles — bees, dust, spray — is one of the most reliable ways to get depth out of any modern model."
+  },
+  {
+    "title": "Cellist, Second Movement",
+    "target": "zimage",
+    "category": "portrait",
+    "tags": ["portrait", "music", "monochrome", "motion"],
+    "user_rating": 8.5,
+    "positive": "A teenage cellist mid-phrase with her eyes closed, bow arm extended, body leaned into the instrument. A single hard light from high on the right carves her cheekbone and leaves the left side of her face in near-darkness. Slight motion blur in the bow hand only; the face is sharp. High-contrast black and white with deep blacks and a clean highlight on the varnished wood.",
+    "negative": "",
+    "notes": "z-image is happiest with short, declarative prose and one clear lighting idea. Asking for motion blur on a single named element rather than 'motion blur' globally is what keeps the face sharp."
+  },
+  {
+    "title": "Kitchen Before Service",
+    "target": "zimage",
+    "category": "interior",
+    "tags": ["interior", "food", "documentary", "steam"],
+    "user_rating": 8,
+    "positive": "A professional kitchen in the ten quiet minutes before service. Stainless steel surfaces wiped down and still wet, a stack of clean white plates under a heat lamp, steam rising slowly from a covered pot. No people. Overhead fluorescent light bounces off every metal surface; the pass beyond is darker and out of focus. Palette of cold steel, warm lamp orange and the white of the plates.",
+    "negative": "",
+    "notes": "Explicitly saying 'no people' works far better on z-image than putting 'people' in a negative field it does not really have."
+  },
+  {
+    "title": "Bathhouse in Winter",
+    "target": "zimage",
+    "category": "architecture",
+    "tags": ["architecture", "interior", "steam", "minimal"],
+    "user_rating": 8.5,
+    "positive": "The interior of a small stone bathhouse in winter. A single square skylight drops a shaft of hard white light onto still water; everything else is dim, and steam thickens the air so the far wall is only a suggestion. Wet basalt walls, a copper ladle on a ledge, condensation beading on cold stone. Symmetrical composition, camera at water level. Palette of wet grey-green, pale steam and one warm point of copper.",
+    "negative": "",
+    "notes": "Camera at water level plus a symmetrical composition is a cheap and reliable way to get a sense of stillness."
+  },
+  {
+    "title": "Radio Telescope at Dusk",
+    "target": "flux",
+    "category": "landscape",
+    "tags": ["landscape", "science", "blue hour", "wide"],
+    "user_rating": 9,
+    "positive": "A single radio telescope dish on a high desert plateau, angled up and slightly away from the camera, seen from perhaps two hundred metres out. It is blue hour: the sky is a deep even gradient from indigo overhead to a thin band of sodium orange at the horizon, and the first stars are visible above the dish. Service lights glow red at the base of the mount. Scrub brush and pale alkali dust in the foreground, catching almost no light. Shot on a 35mm lens from a low tripod, horizon kept dead level, the dish placed on the left third. The whole scene is quiet and enormous; the human structure looks temporary against the sky.",
+    "negative": "",
+    "notes": "Flux follows long compositional instructions accurately, so it is worth spending words on exact placement ('left third', 'horizon dead level') rather than on quality boosters."
+  },
+  {
+    "title": "Flooded Metro",
+    "target": "flux",
+    "category": "concept-art",
+    "tags": ["concept art", "environment", "water", "abandoned", "reflection"],
+    "user_rating": 9,
+    "positive": "An abandoned metro station flooded to platform height, the water absolutely still and holding a perfect mirror of the vaulted tiled ceiling. Daylight enters from a collapsed section of roof at the far end and travels down the platform in a single shaft, striking the water and throwing rippling caustics onto the tiles. Ferns and pale grass have colonised the cracks along the platform edge. A rusted bench sits half-submerged in the foreground, left of frame. The camera is at the near end of the platform, eye level, lens 24mm, so the vault converges toward the light. Palette of algae green, wet cream tile and one warm shaft of daylight. Silent, overgrown, decades after the last train.",
+    "negative": "",
+    "notes": "Perfectly still water doubling the architecture is the whole idea; say 'absolutely still' or the model will add ripples and lose the mirror."
+  },
+  {
+    "title": "Seed Vault Interior",
+    "target": "flux",
+    "category": "sci-fi",
+    "tags": ["sci-fi", "interior", "cold", "institutional", "concept art"],
+    "user_rating": 8.5,
+    "positive": "The interior of an arctic seed vault, a long corridor cut into rock and lined floor to ceiling with sealed black storage crates on white racking. Frost has formed in a thin even coat on every surface and hangs in the air as fine crystal. Cold LED strips run the full length of the ceiling and reflect off the frost so the corridor glows evenly with no warm tone anywhere. One crate has been pulled halfway out on its rails, breaking the rhythm. Camera dead centre, one-point perspective, 28mm, the vanishing point far down the corridor in a dim haze. Palette of glacier blue-white, black polymer and brushed aluminium. Institutional, permanent, faintly reverent.",
+    "negative": "",
+    "notes": "One broken element in an otherwise perfect rhythm ('one crate pulled halfway out') gives the eye somewhere to land and stops the image reading as wallpaper."
+  },
+  {
+    "title": "Ceramic Study, Three Vessels",
+    "target": "sdxl",
+    "category": "still-life",
+    "tags": ["still life", "ceramics", "studio", "soft light", "product"],
+    "user_rating": 8.5,
+    "positive": "still life photograph, three unglazed stoneware vessels of different heights, arranged asymmetrically on a raw plaster shelf, (visible throwing rings:1.2), matte chalky surface, fine grit texture, soft north-window light from camera left, long soft shadow falling right, seamless warm grey background, 100mm macro, f/8, sharp throughout, muted palette of bone, ash grey and pale clay, gallery catalogue aesthetic",
+    "negative": "glossy, shiny, glazed, reflections, plastic, cluttered, props, text, watermark, harsh shadow, blown highlights, oversaturated, lowres, jpeg artifacts",
+    "notes": "SDXL wants tag soup, not prose. The single (throwing rings:1.2) weight is enough — stacking three or four weights above 1.2 is where SDXL prompts usually start to fry."
+  },
+  {
+    "title": "Analogue Synthesiser, Catalogue",
+    "target": "sdxl",
+    "category": "product",
+    "tags": ["product", "studio", "hardware", "clean", "commercial"],
+    "user_rating": 8,
+    "positive": "product photograph, vintage analogue synthesiser, walnut end cheeks, (brushed aluminium faceplate:1.15), colour-coded patch cables coiled neatly, three-quarter view slightly above, large softbox key from upper left, gridded rim light from behind right, seamless dark charcoal background, subtle gradient falloff, 50mm, f/11, tack sharp, commercial catalogue lighting, no visible dust",
+    "negative": "cluttered background, hands, people, fingerprints, dust, scratches, wrinkled backdrop, colour cast, blown highlights, harsh shadow, text, misspelled labels, watermark, lowres, jpeg artifacts, blurry",
+    "notes": "Three-quarter view slightly above is the standard hero angle for hardware; naming it explicitly avoids the flat straight-on shot SDXL defaults to."
+  },
+  {
+    "title": "Frost on a Window, Macro",
+    "target": "sdxl",
+    "category": "macro",
+    "tags": ["macro", "texture", "winter", "abstract", "backlight"],
+    "user_rating": 8,
+    "positive": "extreme macro photograph, ice crystals forming fern patterns on single-pane glass, (dendritic branching structure:1.25), backlit by cold blue dawn, tiny prismatic refractions along the crystal edges, extremely shallow depth of field, sharp plane across the centre falling to bokeh at both edges, 1:1 macro lens, f/4, palette of glacier blue, white and faint violet, abstract natural geometry",
+    "negative": "condensation droplets, dirty glass, fingerprints, warm light, oversaturated, hdr, lowres, jpeg artifacts, watermark, text, blurry throughout",
+    "notes": "'sharp plane across the centre falling to bokeh at both edges' is much more controllable than just asking for shallow depth of field."
+  },
+  {
+    "title": "Tram Stop, Falling Snow",
+    "target": "sdxl",
+    "category": "street",
+    "tags": ["street", "night", "snow", "sodium light", "solitary"],
+    "user_rating": 8.5,
+    "positive": "night street photograph, a single tram stop shelter on an empty avenue, one person waiting inside with their back to the camera, heavy snow falling and lit from behind by a sodium streetlamp, (snowflakes as bright points against darkness:1.2), wet reflective asphalt doubling the lamp, distant tram headlight approaching out of focus, 35mm, f/2, handheld, slight grain, palette of sodium orange, cold blue shadow and black, quiet and cinematic",
+    "negative": "crowds, cars, daylight, oversaturated, hdr, motion blur on the shelter, watermark, text, signature, lowres, jpeg artifacts, bad anatomy",
+    "notes": "Backlit snow is the whole picture. Putting the light source behind the falling snow, not on it, is the difference between atmosphere and white noise."
+  },
+  {
+    "title": "Cartographer's Desk",
+    "target": "sdxl",
+    "category": "still-life",
+    "tags": ["still life", "desk", "warm light", "props", "detail"],
+    "user_rating": 8,
+    "positive": "overhead flat lay, a cartographer's desk in use, hand-drawn coastline in progress on heavy paper, brass dividers, a worn pencil with visible tooth marks, half-drunk tea in a glass leaving a ring on the blotter, (warm lamplight from upper left:1.15), long soft shadows, dark oak surface, 50mm directly overhead, f/8, palette of ink black, warm paper cream, brass and dark wood, tactile and lived-in",
+    "negative": "modern electronics, phone, laptop, plastic, clutter, text on the map, watermark, signature, oversaturated, flat lighting, lowres, jpeg artifacts",
+    "notes": "'in use' plus one sign of interruption (the tea ring, the half-drunk glass) turns a props table into a scene."
+  },
+  {
+    "title": "Salt Flat Mirror",
+    "target": "midjourney",
+    "category": "landscape",
+    "tags": ["landscape", "minimal", "reflection", "wide"],
+    "user_rating": 8.5,
+    "positive": "a thin sheet of water over a salt flat at dawn, perfect mirror of a pale gradient sky, one distant figure walking, immense empty space, minimal composition, horizon dead centre --ar 21:9 --stylize 250 --no clouds, texture",
+    "negative": "clouds, texture",
+    "notes": "Midjourney rewards compression — every word here is load-bearing. --stylize 250 keeps it photographic; above 600 it starts inventing colour."
+  },
+  {
+    "title": "Paper Wasp Architecture",
+    "target": "midjourney",
+    "category": "macro",
+    "tags": ["macro", "nature", "structure", "detail"],
+    "user_rating": 8,
+    "positive": "abandoned paper wasp nest::2 hanging in a dim barn, layered grey pulp with visible mouth-drawn striations, single shaft of dusty light, macro detail, shallow focus --ar 4:5 --stylize 400 --no insects, wasps",
+    "negative": "insects, wasps",
+    "notes": "The ::2 multiplier keeps Midjourney anchored on the nest rather than drifting to the barn. Use it on the noun you actually want."
+  },
+  {
+    "title": "Diner at Closing",
+    "target": "midjourney",
+    "category": "editorial",
+    "tags": ["editorial", "night", "interior", "cinematic"],
+    "user_rating": 8,
+    "positive": "last customer at a diner counter, 2am, warm interior light against black windows, chrome and vinyl, cinematic film still, 35mm, muted amber and deep blue --ar 16:9 --stylize 300 --chaos 10 --no crowd, daylight",
+    "negative": "crowd, daylight",
+    "notes": "A small --chaos value (5-15) adds enough variance between the four grid images to be useful without losing the brief."
+  },
+  {
+    "title": "Instrument Maker's Bench",
+    "target": "nanobanana",
+    "category": "interior",
+    "tags": ["interior", "craft", "warm light", "detail", "narrative"],
+    "user_rating": 8.5,
+    "positive": "A violin maker's workbench photographed as the maker steps away. The top plate of an unfinished instrument rests on a cradle, f-holes cut but not yet purfled, pale spruce still bright and unvarnished. Curls of shaving lie where they fell. A row of small finger planes sits along the back edge in size order, each one worn bright on the sole. Late afternoon light comes through a single dusty window on the left, raking hard across the bench so every shaving casts its own shadow and the grain of the spruce reads clearly. The rest of the workshop falls away into warm brown darkness. Camera at bench height, 50mm, f/4, focused on the f-holes. Palette of pale spruce, warm amber shellac, dark walnut and dust in the light.",
+    "negative": "",
+    "notes": "Nano Banana handles long descriptive prose well and holds a lot of separate object placements at once, so this is a good place to spend words on inventory."
+  },
+  {
+    "title": "Greenhouse in February",
+    "target": "nanobanana",
+    "category": "architecture",
+    "tags": ["architecture", "glass", "plants", "winter", "light"],
+    "user_rating": 8,
+    "positive": "A Victorian glasshouse in February, seen from inside near the door. The glass is fogged with condensation and the panes above are streaked with rain, so the light entering is soft, white and completely directionless. Tropical planting fills the frame at every distance — a banana leaf close on the right, tree ferns at mid depth, and something tall and indistinct lost in the haze at the far end. Cast-iron ribs curve overhead, painted white and flaking. Water beads on the leaves. The air is visibly humid. Camera at standing height, 28mm, deep focus, everything legible but softened by the atmosphere. Palette of every green from near-black to acid, with white iron and grey light.",
+    "negative": "",
+    "notes": "Naming three depth layers explicitly (close right / mid / far) is the most reliable way to get real depth out of a prose-driven model."
+  },
+  {
+    "title": "Kelp Forest from Below",
+    "target": "nanobanana",
+    "category": "wildlife",
+    "tags": ["wildlife", "underwater", "backlight", "nature"],
+    "user_rating": 8.5,
+    "positive": "Looking straight up through a kelp forest from fifteen metres down. The stipes rise in near-parallel columns toward a bright surface that is broken into shifting facets by the swell above. Sunlight comes through in distinct shafts, green where it passes through the blades and white where it does not. A school of small silver fish crosses the upper third. Particulate matter drifts through the beams. The bottom of the frame is dark and cold. Wide angle, 16mm, camera pointed directly at the surface, deep focus. Palette of olive and emerald green, white light and silver.",
+    "negative": "",
+    "notes": "Vertical-up framing plus shafts through a broken surface — the two together are what sells underwater scale."
+  },
+  {
+    "title": "Rooftop Water Tower",
+    "target": "krea2",
+    "category": "architecture",
+    "tags": ["architecture", "rooftop", "dusk", "urban", "americana"],
+    "user_rating": 8,
+    "positive": "A wooden water tower on a Manhattan rooftop at blue hour, weathered cedar staves banded with rusted steel hoops, standing on a black steel frame above a low parapet. The city recedes behind it in flat layers of lit windows going soft with distance. Sky is a clean gradient from deep blue overhead to warm haze at the horizon. Shot from the roof itself on a 35mm lens, camera low so the tower reads tall against the sky, verticals kept true. Palette of weathered grey-brown cedar, oxidised iron and cold blue city light. Still, elevated, slightly lonely.",
+    "negative": "watermark, text overlay",
+    "notes": "'verticals kept true' is worth saying on any architectural prompt — it removes the drunken keystoning that otherwise creeps in."
+  },
+  {
+    "title": "Deep Sea Anglerfish",
+    "target": "krea2",
+    "category": "wildlife",
+    "tags": ["wildlife", "underwater", "bioluminescence", "dark"],
+    "user_rating": 8.5,
+    "positive": "An anglerfish suspended in absolute darkness, lit only by its own lure — a single blue-white point of bioluminescence on a stalk above the head. The light falls off within centimetres, so we see the wet gleam of the jaw, a few translucent teeth and the edge of one eye, and nothing else. Fine marine snow drifts through the small lit volume. Everything beyond is pure black. Macro framing, the fish occupying the lower left, most of the frame empty darkness. Palette of blue-white, wet grey and black. Alien, patient, unsettling.",
+    "negative": "ambient light, blue background, watermark",
+    "notes": "Committing to a single practical light source and then saying explicitly that everything else is black is what prevents the model from helpfully filling in an ambient blue ocean."
+  },
+  {
+    "title": "Letterpress Drawer",
+    "target": "sdxl",
+    "category": "typography",
+    "tags": ["typography", "macro", "print", "texture", "overhead"],
+    "user_rating": 8,
+    "positive": "overhead photograph, an open letterpress type case, lead sorts of mixed sizes in compartmentalised wooden drawers, (ink-stained metal faces:1.2), worn wood dividers, a composing stick with a partial line set, raking light from the left revealing relief and depth, 60mm directly overhead, f/8, palette of dull lead grey, black ink residue and honey-coloured wood, tactile archival documentation",
+    "negative": "legible words, readable text, modern type, plastic, digital font, oversaturated, flat lighting, watermark, signature, lowres, jpeg artifacts",
+    "notes": "Putting 'legible words' in the negative is deliberate — models cannot spell in mirrored lead type, so ask for texture and let the letterforms stay abstract."
+  },
+  {
+    "title": "Foundry Pour",
+    "target": "flux",
+    "category": "editorial",
+    "tags": ["editorial", "industrial", "fire", "reportage", "motion"],
+    "user_rating": 9,
+    "positive": "Two foundry workers in silvered heat suits pouring molten bronze from a hand ladle into a sand mould. The metal is the only significant light source in the building: it throws a hard orange light upward onto their visors and gloves, casts their enormous shadows onto the far wall, and reveals a haze of smoke and dust hanging in the air. Sparks arc away from the stream and die. Everything outside the pour falls into deep warm shadow — the roof structure above is barely legible. The camera is low and slightly to the side, 35mm, fast enough to keep the workers sharp while the falling metal streaks. Palette of incandescent orange, silvered suit and near-black. Dangerous, practised, loud.",
+    "negative": "",
+    "notes": "Making the subject its own light source and then describing what that light hits is the single highest-return move in any dramatic prompt."
+  },
+  {
+    "title": "Archive Stacks",
+    "target": "flux",
+    "category": "interior",
+    "tags": ["interior", "library", "perspective", "quiet"],
+    "user_rating": 8,
+    "positive": "A national archive stack floor, rolling steel shelving compacted tight except for one aisle that has been cranked open. The open aisle runs away from the camera under a line of ceiling lights that switch on in sequence and fade into darkness at the far end. Grey archival boxes fill every shelf, uniform, labelled but unreadable. A single wooden step stool sits abandoned two thirds of the way down. Camera centred in the mouth of the aisle at eye level, 35mm, one-point perspective, verticals true. Palette of institutional grey-green, warm box card and the cold white of the lights. Vast, orderly, entirely empty of people.",
+    "negative": "",
+    "notes": "The abandoned step stool is the only human trace and does more for the mood than adding a figure would."
+  },
+  {
+    "title": "Costume Study — Tidewalker",
+    "target": "flux",
+    "category": "character",
+    "tags": ["character", "costume", "fantasy", "design", "full body"],
+    "user_rating": 8.5,
+    "positive": "Full-body character study of a coastal scavenger called a tidewalker, standing in a neutral three-quarter pose against a plain pale grey background. Layered oilskin coat waxed to a dull sheen, patched at the elbows with mismatched hide. A harness of bleached bone toggles and salvaged brass buckles across the chest. Waders to mid-thigh, crusted with dried salt to a visible tideline. A long hooked pole held in the right hand, its head worn bright. Wind-burned face, hair stiff with salt, eyes narrowed from years of glare. Even, shadowless studio light so every material reads clearly. Palette of waxed brown, bleached bone, verdigris brass and salt white. Concept art turnaround, functional and lived-in, nothing decorative.",
+    "negative": "",
+    "notes": "'nothing decorative' and 'functional' are the two words that keep character design from drifting into generic fantasy armour."
+  },
+  {
+    "title": "Orbital Farm Interior",
+    "target": "nanobanana",
+    "category": "sci-fi",
+    "tags": ["sci-fi", "environment", "plants", "curved", "concept art"],
+    "user_rating": 8.5,
+    "positive": "The interior of a rotating orbital agriculture ring, photographed from a maintenance walkway. The floor curves upward in both directions and closes overhead, so a second field of crops hangs inverted above the camera, perfectly lit and perfectly ordinary. A central light tube runs the length of the ring at the axis, throwing an even, slightly yellow daylight in every direction with almost no shadow. Rows of wheat, drip irrigation lines, a small tracked vehicle parked at the edge of a plot. Handrails and cable trays in worn white paint in the foreground. Camera at walkway height, 24mm, deep focus, the curve exaggerated by the wide lens. Palette of wheat gold, worn white enamel and pale artificial daylight. Utterly mundane and quietly astonishing.",
+    "negative": "",
+    "notes": "The idea is 'a farm that happens to be in space', not 'space'. Describing the crops as ordinary is what makes the curve land."
+  },
+  {
+    "title": "Tea House Threshold",
+    "target": "zimage",
+    "category": "architecture",
+    "tags": ["architecture", "minimal", "light", "interior", "quiet"],
+    "user_rating": 8,
+    "positive": "The threshold of a small tea house seen from inside. A low sliding door stands half open onto a moss garden, and the outside light is much brighter than the interior, so the doorway reads as a pale rectangle and everything inside is dim. A single tatami mat, the edge of an iron kettle, worn wood. Camera low, seated height, square composition, symmetrical. Palette of warm dim brown, pale paper light and moss green.",
+    "negative": "",
+    "notes": "Deliberately blowing the doorway to a pale rectangle instead of asking for balanced exposure is what gives this the feeling of being inside a dark room."
+  },
+  {
+    "title": "Storm Chaser's Windshield",
+    "target": "krea2",
+    "category": "landscape",
+    "tags": ["landscape", "weather", "pov", "dramatic", "motion"],
+    "user_rating": 8,
+    "positive": "The view through a storm chaser's windshield across the plains, shot from the passenger seat. Wipers caught mid-sweep leaving a clean arc across a rain-beaded screen; a wall cloud fills the upper two thirds of the sky ahead, its underside green-black and lowering. The road runs dead straight to a vanishing point. Dashboard instruments glow faintly in the foreground, out of focus. Light is flat and strange — bright at the horizon under the cloud, dark overhead. 24mm from inside the cab, focus on the road and cloud, glass and dash soft. Palette of storm green, wet asphalt grey and one small warm dash glow.",
+    "negative": "lightning bolt, watermark",
+    "notes": "Negatives out the cliché lightning bolt — the wall cloud is scarier without it."
+  },
+  {
+    "title": "Bread, Second Rise",
+    "target": "sdxl",
+    "category": "still-life",
+    "tags": ["food", "still life", "warm", "texture", "macro"],
+    "user_rating": 8,
+    "positive": "food photograph, sourdough loaves on their second rise in floured linen-lined bannetons, (visible flour dusting and skin tension:1.2), one loaf scored and ready, dark wooden proofing table, warm low side light from the right, long soft shadows, slight steam in the air, 60mm, f/5.6, focus on the near loaf, palette of flour white, warm crust gold and dark wood, artisan bakery documentary",
+    "negative": "plastic wrap, modern packaging, perfect symmetry, oversaturated, hdr, hands, text, watermark, lowres, jpeg artifacts, blurry",
+    "notes": "'skin tension' is bakery vocabulary and pulls a much better dough surface than 'realistic dough'."
+  },
+  {
+    "title": "Fox in the Allotments",
+    "target": "krea2",
+    "category": "wildlife",
+    "tags": ["wildlife", "urban", "night", "available light"],
+    "user_rating": 8.5,
+    "positive": "An urban fox standing still among allotment beds at night, caught in the moment of noticing the camera. One paw lifted, ears forward, body angled to leave. The only light is a distant streetlamp behind and to the left, which rims the fur along its back and catches the eyeshine, leaving the face itself in shadow. Bean poles, a water butt and a greenhouse make dark geometry behind. Damp ground, breath faintly visible. 200mm from low and far, shallow focus on the eyes, foreground foliage blurred across the bottom of the frame. Palette of sodium amber rim light, cold blue-black shadow and wet green.",
+    "negative": "daylight, zoo, watermark",
+    "notes": "Shooting through blurred foreground foliage is the single fastest way to make a wildlife image read as observed rather than staged."
+  },
+  {
+    "title": "Chalk Study — Falling Drapery",
+    "target": "sdxl",
+    "category": "abstract",
+    "tags": ["drawing", "study", "monochrome", "classical", "texture"],
+    "user_rating": 7.5,
+    "positive": "red chalk drawing on toned laid paper, study of heavy drapery falling over an unseen edge, (deep folds with sharp cast shadows:1.2), confident hatching, white chalk highlights on the crests, visible paper tooth, no subject beyond the cloth itself, academic drawing study, warm ochre and white on grey-brown paper",
+    "negative": "photo, photorealistic, 3d render, colour, figure, face, hands, digital brush, smooth gradient, watermark, signature, lowres, jpeg artifacts",
+    "notes": "Naming the drawing medium and the paper together ('red chalk on toned laid paper') is far more reliable than 'sketch style'."
+  },
+  {
+    "title": "Cable Ferry at Dawn",
+    "target": "flux",
+    "category": "landscape",
+    "tags": ["landscape", "water", "fog", "transport", "quiet"],
+    "user_rating": 8.5,
+    "positive": "A small cable ferry crossing a wide river in dense dawn fog, seen from the bank it is leaving. The ferry is perhaps eighty metres out and already losing definition — its guide cable emerges from the fog, passes over the deck and disappears again in both directions. A single deck light burns yellow. Two cars and one cyclist on board, all reduced to silhouettes. The water is flat and pewter, the far bank invisible. Nothing in the frame is fully sharp except the mooring post in the near foreground, wet and rope-worn. 85mm from the bank, compressed perspective, low contrast throughout. Palette of pewter, fog white and one warm deck light.",
+    "negative": "",
+    "notes": "One sharp near element in an otherwise soft frame gives the fog something to be measured against."
+  },
+  {
+    "title": "Bat House, Dusk Emergence",
+    "target": "nanobanana",
+    "category": "wildlife",
+    "tags": ["wildlife", "dusk", "motion", "silhouette", "nature"],
+    "user_rating": 8,
+    "positive": "The moment a colony of bats begins to emerge from a limestone cave mouth at dusk. The cave opening is a dark arch in the lower third; from it a ribbon of bats spirals up and out toward the upper right, individuals resolvable near the mouth and dissolving into a smoke-like mass higher up. The sky behind is a warm gradient from orange at the horizon to deep violet overhead, and the bats read as small black shapes against it. Vegetation on the cliff face is already in silhouette. Camera on the ground below and to the side, 70mm, exposed for the sky, shutter fast enough to keep the near bats crisp. Palette of dusk orange, violet and black. Enormous numbers, ordinary evening.",
+    "negative": "",
+    "notes": "'resolvable near the mouth and dissolving into a smoke-like mass higher up' gives the model a rule for density instead of asking for 'many bats'."
+  },
+  {
+    "title": "Copper Still, Distillery",
+    "target": "sdxl",
+    "category": "interior",
+    "tags": ["interior", "industrial", "copper", "warm", "craft"],
+    "user_rating": 8,
+    "positive": "interior photograph, traditional copper pot still in a working distillery, (hand-beaten copper with warm patina and hammer marks:1.2), riveted seams, brass fittings, steam pipes running overhead, terracotta tiled floor, warm tungsten work lights plus cool daylight from a high window, mixed colour temperature, 24mm, f/5.6, deep focus, verticals true, palette of copper orange, cool grey daylight and dark tile, artisan industrial documentation",
+    "negative": "stainless steel, modern factory, clean room, people, oversaturated, hdr, converging verticals, text, watermark, lowres, jpeg artifacts",
+    "notes": "Mixed colour temperature (tungsten plus daylight) is a real photographic condition and reads as authenticity; asking for it explicitly works well on SDXL."
+  },
+  {
+    "title": "Rehearsal Room, Chalk Marks",
+    "target": "krea2",
+    "category": "editorial",
+    "tags": ["editorial", "dance", "interior", "natural light", "empty"],
+    "user_rating": 8,
+    "positive": "An empty dance rehearsal room after a session, mirrors along one wall and a barre along the other, chalk marks and scuffs across the sprung wooden floor. A discarded pair of pointe shoes lies where they were dropped, ribbons trailing. Late light comes through tall windows on the right and lays four bright parallelograms across the floor, one of them falling across the shoes. Dust hangs in the light. Camera at standing height in the corner, 28mm, deep focus, mirror doubling the room without showing the photographer. Palette of pale maple floor, chalk white, warm light and grey wall. Recently occupied, suddenly quiet.",
+    "negative": "photographer reflection, people, watermark",
+    "notes": "Explicitly excluding the photographer's reflection is necessary any time a mirror faces the camera."
+  },
+  {
+    "title": "Cold Open — Motel Sign",
+    "target": "midjourney",
+    "category": "street",
+    "tags": ["street", "neon", "night", "americana", "cinematic"],
+    "user_rating": 8,
+    "positive": "a dead neon motel sign against a bruised twilight sky, two letters still lit, desert scrub below, film still, anamorphic, muted teal and dying pink --ar 2.39:1 --stylize 350 --no people, cars",
+    "negative": "people, cars",
+    "notes": "'two letters still lit' is the detail that makes it specific; without it Midjourney gives you a generic fully-lit neon sign."
+  },
+  {
+    "title": "Portrait Scaffold",
+    "kind": "template",
+    "target": "krea2",
+    "category": "template",
+    "tags": ["template", "portrait", "scaffold", "wildcards"],
+    "user_rating": 9,
+    "positive": "A {close|medium|three-quarter} portrait of {{subject}}, {{action}}. __lighting__. {{detail_note}} Shot on __camera__, focus on the eyes. Palette of __palette__. The mood is __mood__.",
+    "negative": "plastic skin, beauty retouching, watermark",
+    "slots": [
+      { "name": "subject", "label": "Subject", "default_value": "a lighthouse keeper in her seventies", "description": "Who is in the picture. Be specific about age and occupation." },
+      { "name": "action", "label": "Doing what", "default_value": "hands folded on a scarred wooden table", "description": "A verb phrase. Portraits die when the subject is only standing there." },
+      { "name": "detail_note", "label": "One physical detail", "default_value": "A thin white scar crosses one thumb.", "description": "One specific, unglamorous physical fact. This is the highest-value word in the prompt." }
+    ],
+    "notes": "The house portrait scaffold. The slots carry meaning; the wildcards carry variety. Roll it a dozen times and keep the two that surprise you."
+  },
+  {
+    "title": "Environment Scaffold",
+    "kind": "template",
+    "target": "flux",
+    "category": "template",
+    "tags": ["template", "environment", "scaffold", "concept art"],
+    "user_rating": 8.5,
+    "positive": "{{place}}, {{state}}. __weather__. __lighting__. In the near foreground, {{foreground}}; at mid depth, {{middle}}; and at the far end, {{distance}}. Camera at {eye level|ground level|elevated}, __camera__, {deep focus|shallow focus}. Palette of __palette__. The feeling is __mood__.",
+    "negative": "",
+    "slots": [
+      { "name": "place", "label": "Place", "default_value": "An abandoned metro station flooded to platform height" },
+      { "name": "state", "label": "Its condition", "default_value": "the water absolutely still and mirroring the vaulted ceiling", "description": "What has happened to it, or what it is doing right now." },
+      { "name": "foreground", "label": "Near layer", "default_value": "a rusted bench half-submerged" },
+      { "name": "middle", "label": "Mid layer", "default_value": "ferns colonising the platform edge" },
+      { "name": "distance", "label": "Far layer", "default_value": "a collapsed section of roof letting in daylight" }
+    ],
+    "notes": "Three named depth layers is the whole trick. Prose models will honour near/mid/far placement far more reliably than they will honour 'depth'."
+  },
+  {
+    "title": "Product Hero Scaffold",
+    "kind": "template",
+    "target": "sdxl",
+    "category": "template",
+    "tags": ["template", "product", "studio", "scaffold"],
+    "user_rating": 8,
+    "positive": "product photograph, {{product}}, ({{hero_material}}:1.15), {three-quarter view slightly above|straight-on elevation|overhead flat lay}, {large softbox key from upper left|gridded spot key from directly above|soft window light from the left}, {gridded rim light from behind right|white bounce fill from camera right|no fill, deep falloff}, seamless {charcoal|bone white|warm grey} background, {50mm|85mm|100mm macro}, f/11, tack sharp, commercial catalogue lighting",
+    "negative": "cluttered background, hands, people, fingerprints, dust, scratches, wrinkled backdrop, colour cast, blown highlights, harsh shadow, text, misspelled labels, watermark, lowres, jpeg artifacts, blurry",
+    "slots": [
+      { "name": "product", "label": "Product", "default_value": "vintage analogue synthesiser" },
+      { "name": "hero_material", "label": "Hero material", "default_value": "brushed aluminium faceplate", "description": "The one surface the light should show off. Gets the weight." }
+    ],
+    "notes": "Every choice in the variant groups is a real lighting setup, so any roll of this template produces something a photographer would recognise."
+  },
+  {
+    "title": "Golden Hour Cliché Trap",
+    "target": "generic",
+    "category": "abstract",
+    "tags": ["reference", "anti-pattern", "teaching"],
+    "user_rating": 2,
+    "positive": "beautiful stunning amazing photo, masterpiece, best quality, ultra detailed, 8k, hyperrealistic, trending on artstation, award winning, professional, golden hour, epic, breathtaking",
+    "negative": "ugly, bad",
+    "notes": "Kept deliberately as a bad example. Every word here is a quality booster and none of them describe an image — there is no subject, no light direction, no composition. Modern models ignore most of it. Run the Doctor on this to see what a low structure score looks like."
+  },
+  {
+    "title": "Sunday Market, Overhead",
+    "target": "zimage",
+    "category": "street",
+    "tags": ["street", "overhead", "colour", "documentary"],
+    "user_rating": 8,
+    "positive": "A Sunday produce market photographed from directly overhead, three storeys up. Striped awnings make a grid of colour across the frame, with the crowd moving in the gaps between them. Fruit crates read as small blocks of saturated colour. Midday sun casts short hard shadows straight down, so each awning has a crisp dark edge. Deep focus, everything legible, no single subject. Palette of awning red and white, ripe orange, and dark asphalt.",
+    "negative": "",
+    "notes": "'no single subject' is the instruction that stops the model from inventing a hero character in the middle of a pattern shot."
+  },
+  {
+    "title": "Watchmaker's Loupe",
+    "target": "krea2",
+    "category": "macro",
+    "tags": ["macro", "craft", "hands", "detail", "warm"],
+    "user_rating": 8.5,
+    "positive": "Extreme close view over a watchmaker's shoulder as she seats a balance wheel, seen partly through the loupe held in her eye. Tweezers in the right hand, the movement clamped in a brass holder, jewels catching the light as small red points. Fingertips slightly out of focus at the edge of the frame. A single articulated task lamp provides hard direct light from the upper right, throwing tiny sharp shadows from every screw. Palette of brass gold, blued steel, ruby red and deep shadow. The plane of focus is only a few millimetres deep and lands on the balance wheel.",
+    "negative": "watermark, text",
+    "notes": "Naming the exact depth of the focal plane and what it lands on is the most controllable way to direct attention in a macro prompt."
+  },
+  {
+    "title": "Concrete and Mist",
+    "target": "generic",
+    "category": "architecture",
+    "tags": ["architecture", "brutalism", "fog", "monochrome", "minimal"],
+    "user_rating": 8,
+    "positive": "brutalist concert hall exterior in heavy morning fog, (board-formed concrete with visible timber grain:1.2), stepped cantilevered masses, only the nearest two volumes clearly visible and the rest fading into white, no sky, no horizon, wet pavement in the foreground, flat directionless light, 35mm, verticals true, near-monochrome palette of wet grey concrete and fog white",
+    "negative": "sunshine, blue sky, people, cars, oversaturated, hdr, converging verticals, watermark, text, lowres",
+    "notes": "Removing the sky and horizon entirely turns a building photograph into a study of mass. Fog is the cheapest way to do it."
+  },
+  {
+    "title": "Return of the Tide",
+    "target": "flux",
+    "category": "landscape",
+    "tags": ["landscape", "long exposure", "coastal", "minimal", "monochrome"],
+    "user_rating": 8.5,
+    "positive": "A two-minute exposure of an incoming tide over a rock shelf at dusk. The moving water has smoothed to a low even mist that half-covers the rock, so the shelf reads as a series of dark islands with soft white channels between them. A line of ancient wooden fishing stakes runs from the near foreground diagonally out to sea, each one sharp and utterly still, growing smaller until the last is lost in the mist. The sky is a featureless graduated grey; the horizon is barely there. Long exposure black and white, 24mm on a tripod, small aperture, ten-stop filter. Deep blacks in the rock, luminous mid-grey in the water.",
+    "negative": "",
+    "notes": "Long-exposure water is one of the few technical effects that models render convincingly, and the stakes give it the still counterpoint it needs."
+  }
+]
